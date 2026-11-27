@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Aryan Ghobadi</title>
+    <link rel="stylesheet" href="/lugo.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <h1>Things I've Built</h1>
+
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/articles/">Writings</a> |
+        <a href="/projects/">Projects</a> |
+        <a href="/library/">Library</a> |
+        <a href="/cv.pdf">CV</a>
+    </nav>
+
+    <hr>
+
+    <p>
+        An assortment of things I have built over the years.
+        Some were built out of curiosity, some at university,
+        and some because I was bored.
+    </p>
+
+    <p>
+        Most of my source code can be found on
+        <a href="https://github.com/aryanghbd">GitHub</a>.
+    </p>
+
+    <h2>Systems &amp; Financial Computing</h2>
+
+    <ul>
+        <li>
+            <a href="https://github.com/aryanghbd/itchy">
+                itchy
+            </a> — C++20
+
+            <p>
+                A NASDAQ TotalView-ITCH 5.0 binary feed decoder
+                and full-depth L3 limit order book. Uses intrusive
+                linked lists, pool-backed memory allocation and
+                FIFO price-level queues. Currently capable of
+                processing 2.54 million messages per second,
+                including decompression, decoding and book updates.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/the-rusty-vault">
+                The Rusty Vault
+            </a> — Rust
+
+            <p>
+                A concurrent cryptocurrency market data gateway
+                that connects to Kraken, Coinbase and Binance.US,
+                normalising their respective WebSocket feeds into
+                a common event model. An excuse to learn Rust
+                and play around with Tokio.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/options-pricing-engine">
+                Options Pricing Engine
+            </a> — C++17
+
+            <p>
+                An implementation of the Black-Scholes-Merton
+                model for European options, including analytical
+                Greeks, Monte Carlo simulation, convergence
+                analysis and numerical verification.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/udp-fast-reader">
+                UDP Fast Reader
+            </a> — C++
+
+            <p>
+                An ongoing experiment in UDP packet reception
+                and network programming.
+            </p>
+        </li>
+    </ul>
+
+    <h2>Compilers &amp; Computer Architecture</h2>
+
+    <ul>
+        <li>
+            <a href="https://github.com/aryanghbd/benevis">
+                benevis / بنویس
+            </a> — Python
+
+            <p>
+                A small interpreted programming language that
+                allows you to write programs in Persian, Latinised
+                Persian (Pinglish), or a mixture of the two.
+                Includes its own lexer, parser and runtime.
+                Because why shouldn't you be able to program
+                in Farsi?
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/MIPS-CPU">
+                MIPS CPU
+            </a> — SystemVerilog, C++
+
+            <p>
+                A multi-cycle MIPS-compatible processor built
+                at Imperial. Features separate four-way
+                set-associative instruction and data caches,
+                pseudo-LRU replacement, an eight-entry write
+                buffer and an Avalon memory-mapped interface.
+                Tested against 424 instruction-level assembly
+                cases across three memory-delay profiles.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/C-to-MIPS-Compiler">
+                C to MIPS Compiler
+            </a> — C++, Flex
+
+            <p>
+                A university project implementing a compiler
+                that translates C into MIPS assembly, complete
+                with lexical analysis, an abstract syntax tree,
+                three-address intermediate representation and
+                assembly generation. Tested using QEMU.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/mips_assembler">
+                MIPS Assembler
+            </a> — C++
+
+            <p>
+                An assembler written to support the development
+                and verification of our MIPS processor.
+                Converts MIPS assembly instructions into their
+                corresponding machine code.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/Lex-Yacc-Arithmetic-Parser-Interpreter">
+                Arithmetic Parser &amp; Interpreter
+            </a> — Lex, Yacc
+
+            <p>
+                A little arithmetic interpreter supporting
+                binary arithmetic, exponentiation, modulo
+                and implicit multiplication.
+            </p>
+        </li>
+    </ul>
+
+    <h2>Hardware &amp; Embedded Systems</h2>
+
+    <ul>
+        <li>
+            <a href="https://github.com/aryanghbd/fpga-mars-rover">
+                FPGA Mars Rover
+            </a> — C++, Verilog, ESP32
+
+            <p>
+                A remotely operated rover with autonomous
+                navigation and obstacle-response capabilities.
+                Combines an FPGA-based computer vision pipeline,
+                closed-loop PID motor control, ESP32 orchestration
+                and a web-based command centre communicating
+                over MQTT.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/IoToiletRoll">
+                IoToiletRoll
+            </a> — Raspberry Pi, MERN
+
+            <p>
+                An Internet of Things-enabled toilet roll holder
+                that tracks household toilet paper consumption.
+                Built as part of an embedded systems module
+                at Imperial.
+            </p>
+        </li>
+    </ul>
+
+    <h2>Miscellaneous Experiments</h2>
+
+    <ul>
+        <li>
+            <a href="https://github.com/aryanghbd/mCp">
+                mCp
+            </a>
+
+            <p>
+                The MCP of suffering and despair.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/marvin">
+                Marvin
+            </a>
+
+            <p>
+                A mental health support bot for Discord.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/SimpleWallet">
+                SimpleWallet
+            </a> — Ethereum
+
+            <p>
+                A shared cryptocurrency wallet implemented
+                as a smart contract, with configurable
+                allowances for individual accounts.
+            </p>
+        </li>
+
+        <li>
+            <a href="https://github.com/aryanghbd/Address_Book">
+                Address Book
+            </a> — C++
+
+            <p>
+                An old command-line address book written using
+                only the C++ standard library, with persistent
+                storage in a local text file.
+            </p>
+        </li>
+    </ul>
+
+    <h2>This Website</h2>
+
+    <p>
+        My digital homestead. Handwritten HTML and CSS,
+        served by nginx on Persepolis, my Debian VPS.
+        Version control and deployment are also independently
+        managed using Git, SSH and rsync.
+    </p>
+
+    <hr>
+
+    <footer>
+        <p>
+            <a href="/">Return home</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
